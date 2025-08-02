@@ -66,6 +66,9 @@ class MainActivity : AppCompatActivity(), Detector.DetectorListener {
     private var bitmapBuffer: Bitmap? = null
     private var depthMap: Array<FloatArray>? = null
 
+    private var frameStep = 0;
+    private val TOTAL_PIPELINE_STEPS = 3;
+
     // Data class for region analysis
     private data class RegionAnalysis(
         val leftOccupied: Boolean,
